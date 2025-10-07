@@ -1,0 +1,233 @@
+body {
+    background-color: hsl(353, 55%, 87%)
+}
+
+h1 {
+    background-color: #eb79ac;
+    border: 1vw solid #f29ec4;
+    padding: 3%;
+    margin-right: 30vw;
+    margin-left: 30vw;
+    margin-top: 5vw;
+    margin-bottom: 5vw;
+    border-radius: 1em;
+    color: #fcf2e5;
+    text-align: center;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-style: normal;
+    font-weight: 800;
+}
+
+h2 {
+    margin-top: 5em;
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    justify-content: center;
+}
+
+h3 {
+    margin-left: 10%;
+    margin-right: 20%;
+}
+
+p {
+    justify-content: center;
+    margin-left: 10%;
+    margin-right: 10%;
+}
+
+h3,
+h4,
+p {
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    font-size: larger;
+}
+
+li {
+    margin-right: 8em;
+    margin-left: 8em;
+}
+
+a {
+    background-color: #eb79ac;
+    font-family: harri-text, sans-serif;
+    font-style: normal;
+    font-weight: 200;
+    color: rgb(2, 2, 2);
+    padding: 0.5em;
+    border-radius: 1em;
+    transition-duration: 600ms;
+    justify-content: center;
+    text-decoration-line: none;
+    list-style: none;
+}
+
+a:hover {
+    background-color: rgb(228, 130, 204);
+    padding: 1em;
+}
+
+a:focus {
+    background-color: rgb(236, 168, 181);
+
+}
+
+a:active {
+    background-color: rgb(241, 138, 231);
+}
+
+main .video-wrapper {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-top: 3em;
+
+}
+
+.producten-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1em;
+    justify-content: center;
+}
+
+.producten-container img {
+    width: 25%;
+    height: 60%;
+    margin: 1em;
+}
+
+.producten-container article {
+    background-color: #f0f0f0;
+    margin: 1em;
+    margin-right: 6em;
+    margin-left: 6em;
+    border-radius: 0.5em;
+    text-align: center;
+    max-height: 10em;
+}
+
+.producten-container .product-info {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: left;
+}
+
+article {
+    background-color: #fcf2e5;
+    color: rgb(13, 13, 14);
+    border-radius: 1em;
+    padding: 0.5em;
+    justify-content: center;
+    display: flex;
+    margin-right: 20em;
+    margin-left: 20em;
+    margin-top: 3em;
+}
+
+article p {
+    padding: 1em;
+}
+
+section nav {
+    display: flex;
+    justify-content: flex-end;
+    margin-right: 3em;
+}
+
+section nav a {
+    width: 8em;
+    height: auto;
+    background-color: #fcf2e5;
+}
+
+.overons-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.overons-wrapper img {
+    padding: 5em;
+    width: 50%;
+    height: auto;
+}
+
+.overons {
+    display: flex;
+    font-size: larger;
+    margin: 5em;
+}
+
+.afl.img {
+    width: 0.5rem;
+    height: 0.5rem;
+}
+
+.quotes-container {
+    display: flex;
+    gap: 1em;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.quotes-container article {
+    margin: 0em;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #fcf2e5;
+    border-radius: 0.5em;
+    padding: 1em;
+    max-width: 15em;
+    text-align: center;
+}
+
+.quotes-container p {
+    margin: 0;
+    font-style: italic;
+    color: #555;
+}
+
+footer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+footer img {
+    width: 15%;
+    height: auto;
+    border-radius: 7em;
+    margin-top: 3em;
+}
+
+footer p {
+    display: flex;
+    align-items: center;
+}
+
+
+.hidden {
+    clip: rect(0 0 0 0);
+    clip-path: inset(50%);
+    overflow: hidden;
+    position: absolute;
+    white-space: nowrap;
+}
+
+/* bron voor hidden: https://www.a11yproject.com/posts/how-to-hide-content/ */
+
+.button-meerafl {
+    display: flex;
+    justify-content: right;
+    margin-right: 2em;
+}
